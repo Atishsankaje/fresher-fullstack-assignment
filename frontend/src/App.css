@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background:#f7f8fb; color:#222; }
+.app header { text-align:center; margin-bottom:20px; }
+.course-list { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+.card { background:white; padding:16px; border-radius:8px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.card h3 { margin:0 0 8px 0; }
+.card p { margin:0 0 12px 0; color:#555; }
+button { background:#1f8ef1; color:white; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; }
+button[disabled] { opacity:0.6; cursor:default; }
+.badge { display:inline-block; padding:6px 10px; background:#16a34a; color:white; border-radius:6px; }
